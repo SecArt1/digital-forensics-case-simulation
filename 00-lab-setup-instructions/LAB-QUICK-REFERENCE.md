@@ -22,7 +22,7 @@
 | **Monitoring Interface** | bond0 (NO IP - passive monitoring) |
 | **Web UI** | https://10.10.1.10 |
 | **SSH Access** | `ssh onion@10.10.1.10` |
-| **Web Login** | rewmoh3@gmail.com |
+| **Web Login** | <your-admin-email> |
 | **Snapshot** | Baseline-Configured-20251012 |
 
 **Key Components:**
@@ -127,7 +127,7 @@
 **Security Onion Web UI:**
 ```
 URL: https://10.10.1.10
-Login: rewmoh3@gmail.com
+Login: <your-admin-email>
 ```
 
 **Security Onion SSH:**

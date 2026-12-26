@@ -30,7 +30,6 @@
 
 **Files:**
 - `01-incident-response/incident-report.md`
-- `01-incident-response/initial-assessment.md`
 - `02-evidence-collection/evidence-inventory.md`
 - `chain-of-custody/custody-forms.md`
 
@@ -45,9 +44,6 @@
 
 **Files:**
 - `03-forensic-imaging/imaging-log.md`
-- `03-forensic-imaging/hash-verification.md`
-- `04-data-recovery/recovery-log.md`
-- `04-data-recovery/recovered-files-inventory.md`
 
 ### Week 3: Analysis
 **Status:** [ ] Complete [ ] In Progress [ ] Not Started
@@ -60,9 +56,7 @@
 
 **Files:**
 - `05-analysis/file-system-analysis.md`
-- `05-analysis/artifact-analysis.md`
 - `05-analysis/timeline-analysis.md`
-- `05-analysis/findings-summary.md`
 
 ### Week 4: Final Reporting
 **Status:** [ ] Complete [ ] In Progress [ ] Not Started
@@ -75,9 +69,6 @@
 
 **Files:**
 - `06-final-report/executive-summary.md`
-- `06-final-report/technical-report.md`
-- `06-final-report/expert-testimony-prep.md`
-- `06-final-report/case-closure.md`
 
 ---
 

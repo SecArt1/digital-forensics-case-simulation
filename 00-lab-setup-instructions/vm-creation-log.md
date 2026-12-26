@@ -135,7 +135,7 @@ Get-VMNetworkAdapter -VMName "Security Onion" | Where-Object {$_.SwitchName -eq 
 
 **Computer Name:** securityonion  
 **Administrator Account:** onion  
-**Web UI Admin:** rewmoh3@gmail.com  
+**Web UI Admin:** <your-admin-email>  
 **Time Zone:** Configured during install  
 **System Updates:** Applied during installation
 
@@ -161,7 +161,7 @@ Get-VMNetworkAdapter -VMName "Security Onion" | Where-Object {$_.SwitchName -eq 
 
 **Web Interface:**
 - URL: https://10.10.1.10
-- Login: rewmoh3@gmail.com
+- Login: <your-admin-email>
 - Allowed Networks: 10.10.1.0/24
 
 **Screenshot:** `screenshots/lab-setup/security-onion-post-config-20251012.png`
